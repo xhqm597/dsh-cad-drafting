@@ -23,16 +23,27 @@ The bundled skill `cad-drafting` tells the agent when to use them, which spec sh
 
 ## Install
 
-1. Put this folder anywhere on the machine.
-2. Resolve the three absolute paths in `cordis.patch.yml` automatically:
-   ~~~powershell
-   powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
-   ~~~
-   It detects a real Python (skipping the Windows Store stub), checks `pywin32`/`ezdxf`, and rewrites `__PYTHON__`, `__SERVER__`, `__SKILLS__`.
-3. In DSH open **Plugins -> Add plugin** and select this folder.
-4. Call `cad_doctor`; expect `verdict: OK`.
+**Option A - from the v1.0.0 release tarball (recommended)**
 
-If your Python lives elsewhere, pass it: `install.ps1 -Python C:\Python312\python.exe`.
+~~~powershell
+dsh plugin --profile desktop add https://github.com/xhqm597/dsh-cad-drafting/releases/download/v1.0.0/dsh-cad-drafting-1.0.0.tgz
+~~~
+
+Then run the bundled setup script once so the three absolute paths in `cordis.patch.yml` point at this machine (the tarball is the package source, so unpack it first if `dsh` keeps it in the profile store):
+
+~~~powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
+~~~
+
+**Option B - from this repository**
+
+1. Clone or download the repository.
+2. Run `powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1` - it detects a real Python (skipping the Windows Store stub), checks `pywin32`/`ezdxf`, and rewrites `__PYTHON__`, `__SERVER__`, `__SKILLS__`.
+3. In DSH open **Plugins -> Add plugin** and select the folder.
+
+**Verify**: call `cad_doctor`; expect `verdict: OK`, then draw and verify a sample with `cad_draw` / `cad_verify`.
+
+If your Python lives elsewhere: `install.ps1 -Python C:\Python312\python.exe`.
 
 ## Example spec
 
