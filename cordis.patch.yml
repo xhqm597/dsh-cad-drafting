@@ -1,0 +1,21 @@
+# dsh-cad-drafting — MCP five tools + local skill
+# NOTE: replace __PYTHON__, __SERVER__ and __SKILLS__ before installing,
+# or run scripts/install.ps1 on the target machine to do it automatically.
+- insert:
+    - id: mcp-autocad-gb
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: autocadgb
+        transport: stdio
+        command: '__PYTHON__'
+        args: [ '__SERVER__' ]
+        env:
+          PYTHONIOENCODING: 'utf-8'
+          PYTHONUNBUFFERED: '1'
+    - id: skill-cad-drafting
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: cad-drafting
+        includeDefaultRoots: false
+        customSkillDirs:
+          - '__SKILLS__'

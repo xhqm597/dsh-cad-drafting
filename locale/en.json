@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CAD GB drafting",
+    "description": "Draw, verify and export GB-standard 2D mechanical drawings inside AutoCAD 2025 through five MCP tools: cad_doctor checks the environment, cad_draw renders a specification (flange, shaft, or generic entities and dimensions) into a native DWG with a GB frame, title block, long-Fangsong text and GB dimension style, cad_verify reopens the DWG and reports entity counts, measured dimensions, text overlaps, out-of-frame text and DXF audit errors, and cad_pdf exports an A3 PDF. Use cad_parts to list supported part, entity and dimension types. Requires a licensed AutoCAD 2025 full edition, pywin32 and full file access; drawings are schematic drafts and structural details must be reviewed by an engineer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

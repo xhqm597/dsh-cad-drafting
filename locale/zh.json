@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CAD 国标出图",
+    "description": "通过五个 MCP 工具在 AutoCAD 2025 中绘制、校验并导出符合国标的二维机械图：cad_doctor 检查环境；cad_draw 按图纸参数（法兰、阶梯轴或通用图元与标注）生成原生 DWG，含 GB 图框、标题栏、长仿宋文字与 GB 标注样式；cad_verify 重新打开图纸并报告实体计数、标注测量值、文字重叠、出框与 DXF 审计；cad_pdf 导出 A3 PDF；cad_parts 列出支持的零件、图元与标注类型。需要正版 AutoCAD 2025 完整版、pywin32 与完整文件权限；图纸为方案初稿，结构细节须工程师复核。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

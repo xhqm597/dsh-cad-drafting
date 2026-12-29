@@ -1,0 +1,43 @@
+{
+  "name": "dsh-cad-drafting",
+  "version": "1.0.0",
+  "description": "Draw, verify and export GB-standard 2D mechanical drawings in AutoCAD 2025 through five MCP tools, plus a cad-drafting skill.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "cad",
+    "autocad",
+    "gb",
+    "drawing",
+    "mcp"
+  ],
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skills",
+    "server",
+    "scripts",
+    "install.ps1",
+    "requirements.txt",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

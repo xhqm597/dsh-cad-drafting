@@ -1,0 +1,4 @@
+pywin32>=306
+ezdxf>=1.4,<2
+pypdf>=5
+Pillow>=10
