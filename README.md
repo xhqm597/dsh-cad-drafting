@@ -23,19 +23,25 @@ The bundled skill `cad-drafting` tells the agent when to use them, which spec sh
 
 ## Install
 
-**Option A - from the v1.0.0 release tarball (recommended)**
+**Option A - from npm (recommended)**
+
+~~~powershell
+dsh plugin --profile desktop add dsh-cad-drafting
+~~~
+
+Then run the bundled setup script once so `cordis.patch.yml` gets this machine's three absolute paths:
+
+~~~powershell
+powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.dsh\profiles\desktop\node_modules\dsh-cad-drafting\scripts\install.ps1"
+~~~
+
+**Option B - from the v1.0.0 release tarball**
 
 ~~~powershell
 dsh plugin --profile desktop add https://github.com/xhqm597/dsh-cad-drafting/releases/download/v1.0.0/dsh-cad-drafting-1.0.0.tgz
 ~~~
 
-Then run the bundled setup script once so the three absolute paths in `cordis.patch.yml` point at this machine (the tarball is the package source, so unpack it first if `dsh` keeps it in the profile store):
-
-~~~powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
-~~~
-
-**Option B - from this repository**
+**Option C - from this repository**
 
 1. Clone or download the repository.
 2. Run `powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1` - it detects a real Python (skipping the Windows Store stub), checks `pywin32`/`ezdxf`, and rewrites `__PYTHON__`, `__SERVER__`, `__SKILLS__`.
