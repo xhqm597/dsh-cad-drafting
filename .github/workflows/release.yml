@@ -20,5 +20,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release view v1.0.0 >/dev/null 2>&1 || gh release create v1.0.0 --title "dsh-cad-drafting v1.0.0" --notes "MCP five tools + cad-drafting skill for GB-standard AutoCAD drafting. Install: run scripts/install.ps1, then Plugins > Add plugin."
-          gh release upload v1.0.0 dsh-cad-drafting-1.0.0.tgz --clobber
+          gh release view v1.0.1 >/dev/null 2>&1 || gh release create v1.0.1 --title "dsh-cad-drafting v1.0.1" --notes "Nine MCP tools, dimension TextOverride, server path/hash in doctor, DXF/PNG/selftest/recover, configurable title block, hatch validation, A3 PDF media matching."
+          gh release upload v1.0.1 dsh-cad-drafting-1.0.1.tgz --clobber
