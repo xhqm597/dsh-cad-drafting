@@ -1,7 +1,7 @@
 {
   "name": "dsh-cad-drafting",
-  "version": "1.0.0",
-  "description": "Draw, verify and export GB-standard 2D mechanical drawings in AutoCAD 2025 through five MCP tools, plus a cad-drafting skill.",
+  "version": "1.0.1",
+  "description": "Draw, verify and export GB-standard 2D mechanical drawings in AutoCAD 2025 through nine MCP tools, plus a cad-drafting skill.",
   "type": "module",
   "license": "MIT",
   "keywords": [
@@ -29,7 +29,8 @@
     "scripts",
     "requirements.txt",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "dsh": {
     "bundle": {
